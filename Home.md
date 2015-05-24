@@ -1,0 +1,44 @@
+#Contents
+1. [About FreeKernelJS](#about)
+2. [When Should I Use FreeKernelJS?](#use)
+3. [Templates](#templates)
+4. [Getting Started](#getting-started)
+5. [Development Tools](#development)
+6. [License](#license)
+7. [Releases](#releases)
+
+# <a name="templates"></a> About FreeKernelJS
+FreeKernelJS aims to provide a developer with tools to generates a web app structured from a template, and to use common tasks in development such as: testing the application, generate documentation, produce a distribution version, and more.
+
+##### FreeKernelJS is based on these technologies:
+[![Yeoman](http://pixel-cookers.github.io/built-with-badges/yeoman/yeoman-short.png)](http://yeoman.io/)
+[![Grunt](http://pixel-cookers.github.io/built-with-badges/grunt/grunt-short.png)](http://gruntjs.com/)
+[![Bower](http://pixel-cookers.github.io/built-with-badges/bower/bower-short.png)](http://bower.io/)
+[![Karma](http://pixel-cookers.github.io/built-with-badges/karma/karma-short.png)](https://karma-runner.github.io)
+
+# <a name="use"></a> When Should I Use FreeKernelJS?
+- [x] You are looking to learn the basics.
+- [x] You need a tool to kick start your web project.
+- [x] You want to test standard technologies and learn how to use them.
+- [x] You want to generate a skeleton app that can be extended and used in large projects.
+- [x] You want to produce quickly several different apps, build with different UI packages/libraries.
+
+# <a name="templates"></a> Templates
+FreeKernelJS offers a collection of templates from which you can choose.
+Each template contains different features and UI libraries, and can be used to generate an app.  
+A list of available templates is specify here: [Templates](templates)
+
+# <a name="getting-started"></a> Getting Started
+1. **Installation**: first, you will need to [install the environment](installation) with only 3 easy steps.
+2. **Generating a new app**: then you can learn [how to generate a new app, and how to configure it](Generate an App). 
+
+# <a name="development"></a> Development Tools
+FreeKernelJS comes with a set of tasks, powered by Grunt, which can be used during development to perform routine operations such as: unit testing, distribution, Sass compilation, etc.  
+A list of available tasks and how to use them can be found here: [Use Grunt Tasks in Development](grunt-tasks)
+
+# <a name="license"></a> License
+This project is under the [MIT License](LICENSE).
+
+# <a name="releases"></a> Releases
+[Latest releases](https://github.com/FreeKernelJS/generator-freekerneljs/releases) of FreeKernelJS
+
