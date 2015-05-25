@@ -7,8 +7,8 @@
 6. [License](#license)
 7. [Releases](#releases)
 
-# <a name="templates"></a> About FreeKernelJS
-FreeKernelJS aims to provide a developer with tools to generates a web app structured from a template, and to use common tasks in development such as: testing the application, generate documentation, produce a distribution version, and more.
+# <a name="about"></a> About FreeKernelJS
+FreeKernelJS aims to provide developers with a set of tools to generate a Web app structured from a template, and to use common tasks in development such as: testing the application, generate documentation, produce a distribution version, and more.
 
 ##### FreeKernelJS is based on these technologies:
 [![Yeoman](http://pixel-cookers.github.io/built-with-badges/yeoman/yeoman-short.png)](http://yeoman.io/)
@@ -18,7 +18,7 @@ FreeKernelJS aims to provide a developer with tools to generates a web app struc
 
 # <a name="use"></a> When Should I Use FreeKernelJS?
 - [x] You are looking to learn the basics.
-- [x] You need a tool to kick start your web project.
+- [x] You need a tool to kick start your Web project.
 - [x] You want to test standard technologies and learn how to use them.
 - [x] You want to generate a skeleton app that can be extended and used in large projects.
 - [x] You want to produce quickly several different apps, build with different UI packages/libraries.
