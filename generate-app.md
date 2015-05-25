@@ -3,7 +3,7 @@
 2. [Run the Generator](#run)
 3. [Configurations](#config)
 4. [The Output Files](#output)
-5. [Running the Application](#running)
+5. [Launch The Application](#launch)
 6. [Demo Application](#demo)
 
 # <a name="create-folder"></a> Create a Project Folder
@@ -59,7 +59,7 @@ After installation is successful you can find the output files through the outpu
     $ cd <project_folder>/app
 ```
 
-# <a name="running"></a> Running the Application
+# <a name="launch"></a> Launch The Application
 The *"project_folder"* should now have the following folders and files:
 ```
 .
@@ -82,7 +82,8 @@ If the *"project_folder"* is not located directly under your server root, you ca
 
 This should be the result:
 
-<img src="https://github.com/FreeKernelJS/generator-freekerneljs/tree/master/docs/images/Clipboard01.png">
+
+<img src="https://github.com/FreeKernelJS/generator-freekerneljs/rawtree/master/docs/images/Clipboard01.png"/>
 
 # <a name="demo"></a> Demo Application
 Here is an example to an application that has been developed using FreeKernelJS Generator, and is based on [freekerneljs-basic-app-md](app/templates/freekerneljs-basic-app-md) template:
