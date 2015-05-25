@@ -24,20 +24,20 @@ FreeKernelJS aims to provide a developer with tools to generates a web app struc
 - [x] You want to produce quickly several different apps, build with different UI packages/libraries.
 
 # <a name="templates"></a> Templates
-FreeKernelJS offers a collection of templates from which you can choose.
+FreeKernelJS offers a collection of templates from which you can choose.  
 Each template contains different features and UI libraries, and can be used to generate an app.  
-A list of available templates is specify here: [Templates](templates)
+A list of available templates is specified in this page: **[Templates](templates)**
 
 # <a name="getting-started"></a> Getting Started
-1. **Installation**: first, you will need to [install the environment](installation) with only 3 easy steps.
-2. **Generating a new app**: then you can learn [how to generate a new app, and how to configure it](Generate an App). 
+1. **[Installation](installation)**: first, you will need to install the environment with only 3 easy steps!
+2. **[Generating A New App](generate-app)**: then you can learn how to generate a new app, and how to configure it. 
 
 # <a name="development"></a> Development Tools
 FreeKernelJS comes with a set of tasks, powered by Grunt, which can be used during development to perform routine operations such as: unit testing, distribution, Sass compilation, etc.  
-A list of available tasks and how to use them can be found here: [Use Grunt Tasks in Development](grunt-tasks)
+A list of available tasks and instructions on how to use them can be found on this page: **[Use Grunt Tasks in Development](grunt-tasks)**
 
 # <a name="license"></a> License
-This project is under the [MIT License](LICENSE).
+This project is under the [MIT License](https://github.com/FreeKernelJS/generator-freekerneljs/blob/master/LICENSE).
 
 # <a name="releases"></a> Releases
 [Latest releases](https://github.com/FreeKernelJS/generator-freekerneljs/releases) of FreeKernelJS
