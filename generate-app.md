@@ -14,8 +14,8 @@ First, you will need to create a new *`project_folder`* where you would like for
 The *`project_folder`* will contain both the development and the distribution versions of the application.  
 You can create the project folder directly under your local server root (recommended).
 ```
-    $ mkdir <local_server_root>/<project_folder>
-    $ cd <local_server_root>/<project_folder>
+    $ mkdir <local_server>/<project_folder>
+    $ cd <local_server>/<project_folder>
 ```
 
 # <a name="run"></a> Run The Generator
@@ -101,7 +101,7 @@ The *`project_folder`* should now have the following folders and files structure
 - **Gruntfile.js file**: contains Grunt tasks. Can be edited to add more tasks or manage existing tasks. For details please refer to the [Use Grunt Tasks in Development](/FreeKernelJS/generator-freekerneljs/wiki/grunt-tasks) page.
 
 # <a name="launch"></a> Launch The Application
-You should refer to this URL in the browser: *`http://<local_server_root>/<project_folder>/app`*.
+You should refer to this URL in the browser: *`http://<local_server>/<project_folder>/app`*.
 
 > If the *`project_folder`* is not located directly under your server root, you can copy it there and then run the URL from browser.
 
