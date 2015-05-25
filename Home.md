@@ -30,7 +30,7 @@ A list of available templates is specified in this page: **[Templates](templates
 
 # <a name="getting-started"></a> Getting Started
 1. **[Installation](installation)**: first, you will need to install the environment with only 4 easy steps!
-2. **[Generating A New App](generate-app)**: then you can learn how to generate a new app, and how to configure it. 
+2. **[Generate A New App](generate-app)**: then you can learn how to generate a new app, and how to configure it. 
 
 # <a name="development"></a> Development Tools
 FreeKernelJS comes with a set of tasks, powered by Grunt, which can be used during development to perform routine operations such as: unit testing, distribution, Sass compilation, etc.  
