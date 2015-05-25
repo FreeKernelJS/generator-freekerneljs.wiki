@@ -1,0 +1,17 @@
+# Install FreeKernelJS in Four Steps
+Follow these four steps to setup your environment and install FreeKernelJS:
+
+#### Step 1: 
+Install [Node.js](https://nodejs.org) (including npm)
+
+#### Step 2: 
+Install <a href="http://bower.io/">Bower</a> globally:  
+``` $ npm install -g bower ```
+
+#### Step 3: 
+Install <a href="http://yeoman.io/">Yeoman</a> globally:  
+``` $ npm install -g yo ```
+
+#### Step 4: 
+Install FreeKernelJS Generator globally:   
+``` $ npm install -g generator-freekerneljs ```
