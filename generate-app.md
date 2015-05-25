@@ -33,8 +33,7 @@ During installation, various configuration values can be set for your applicatio
 The generator wizard will prompt you for values, or you can accept default by pressing enter. 
 After the installation is complete you can still set these values manually.
 
-![](/FreeKernelJS/generator-freekerneljs/tree/master/docs/images/freekerneljs-generator.png)
-
+![](/FreeKernelJS/generator-freekerneljs/wiki/images/freekerneljs-generator.png)
 
 Available configurations:
 - **Select a template**. Select which template you would like to use. For more details see [Templates](#templates) section above.
@@ -82,8 +81,7 @@ If the *"project_folder"* is not located directly under your server root, you ca
 
 This should be the result:
 
-
-<img src="https://github.com/FreeKernelJS/generator-freekerneljs/rawtree/master/docs/images/Clipboard01.png"/>
+![](/FreeKernelJS/generator-freekerneljs/wiki/images/app.png)
 
 # <a name="demo"></a> Demo Application
 Here is an example to an application that has been developed using FreeKernelJS Generator, and is based on [freekerneljs-basic-app-md](app/templates/freekerneljs-basic-app-md) template:
