@@ -6,6 +6,7 @@
   2. [Distribution Task](#dist)
   3. [Compile Sass Files Task](#compile)
   4. [Generate Documentation Task](#docs)
+  5. [Unit Testing Task](#testing)
 
 # <a name="intro"></a> Intro
 You might want to use runner tasks during development.  
@@ -66,4 +67,11 @@ Instructions about the format and how to write it can be found here: [Writing An
 ``` 
     $ cd <project_folder>
     $ grunt docs
+```
+
+#### <a name="testing"></a> Unit Testing Task
+Run tests that were written with [Jasmine](http://jasmine.github.io/edge/introduction.html) testing framework using [Karma](https://karma-runner.github.io). 
+``` 
+    $ cd <project_folder>
+    $ grunt test
 ```
