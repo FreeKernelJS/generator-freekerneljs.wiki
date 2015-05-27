@@ -1,20 +1,40 @@
-# Install FreeKernelJS in Four Steps
-Follow these four steps to setup your environment and install FreeKernelJS:
+#Contents
+1. [Step 1: Install Node.js](#nodejs)
+2. [Step 2: Install Bower](#bower)
+3. [Step 3: Install Yeoman](#yeoman)
+4. [Step 4: Install Grunt](#grunt)
+5. [Step 5: Install FreeKernelJS Generator](#freekerneljs)
+6. [Recommendations](#recommendations)
 
-#### Step 1: 
+# Install FreeKernelJS
+Follow these steps to setup your environment and install FreeKernelJS:
+
+#### <a name="nodejs"></a> Step 1: 
 Install [Node.js](https://nodejs.org) (including npm)
 
-#### Step 2: 
-Install <a href="http://bower.io/">Bower</a> globally:  
+#### <a name="bower"></a> Step 2: 
+Install [Bower](http://bower.io/) globally:  
 ``` $ npm install -g bower ```
 
 > If this action fails and you run into some errors make sure to have the **appropriate permissions or root access**, so you will be able to install it globally (for example on iOS run `sudo npm install -g bower`).  
-Also it is recommended to have [Git](http://git-scm.com/) installed.
 
-#### Step 3: 
-Install <a href="http://yeoman.io/">Yeoman</a> globally:  
+#### <a name="yeoman"></a> Step 3: 
+Install [Yeoman](http://yeoman.io/) globally:  
 ``` $ npm install -g yo ```
 
-#### Step 4: 
+#### <a name="grunt"></a> Step 4: 
+Install [Grunt](http://gruntjs.com/) globally:  
+``` $ npm install -g grunt-cli ```
+
+#### <a name="freekerneljs"></a> Step 5: 
 Install FreeKernelJS Generator globally:   
 ``` $ npm install -g generator-freekerneljs ```
+
+-------------------------------------------------------------
+
+#### <a name="recommendations"></a> Recommendations: 
+- Install [Git](http://git-scm.com/).
+- Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.
+``` 
+    $ gem install sass
+```
