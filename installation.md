@@ -1,13 +1,11 @@
 #Contents
 1. [Step 1: Install Node.js](#nodejs)
-2. [Step 2: Install Bower](#bower)
-3. [Step 3: Install Yeoman](#yeoman)
-4. [Step 4: Install Grunt](#grunt)
-5. [Step 5: Install FreeKernelJS Generator](#freekerneljs)
-6. [Problems During Installation](#problems)
+2. [Step 2: Install Yeoman, Grunt and Bower](#bower)
+3. [Step 3: Install FreeKernelJS Generator](#freekerneljs)
+4. [Problems During Installation](#problems)
   1. [Error: EACCES mkdir](#error-per)
   2. [peerDependencies Warning](#peerDependencies)
-7. [Recommendations](#recommendations)
+5. [Recommendations](#recommendations)
 
 # Install FreeKernelJS
 Follow these steps to setup your environment and install FreeKernelJS:
@@ -16,18 +14,10 @@ Follow these steps to setup your environment and install FreeKernelJS:
 Install [Node.js](https://nodejs.org) (including npm)
 
 #### <a name="bower"></a> Step 2: 
-Install [Bower](http://bower.io/) globally:  
-``` $ npm install -g bower ```
+Install [Bower](http://bower.io/), [Yeoman](http://yeoman.io/), and [Grunt](http://gruntjs.com/) globally:  
+``` $ npm install -g bower yo grunt-cli ```
 
-#### <a name="yeoman"></a> Step 3: 
-Install [Yeoman](http://yeoman.io/) globally:  
-``` $ npm install -g yo ```
-
-#### <a name="grunt"></a> Step 4: 
-Install [Grunt](http://gruntjs.com/) globally:  
-``` $ npm install -g grunt-cli ```
-
-#### <a name="freekerneljs"></a> Step 5: 
+#### <a name="freekerneljs"></a> Step 3: 
 Install FreeKernelJS Generator globally:   
 ``` $ npm install -g generator-freekerneljs ```
 
