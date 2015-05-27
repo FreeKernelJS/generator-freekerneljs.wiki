@@ -1,7 +1,6 @@
 #Contents
 1. [Intro](#intro)
-2. [Installation](#install)
-3. [Tasks](#tasks)
+2. [Tasks](#tasks)
   1. [Watch Task](#watch)
   2. [Distribution Task](#dist)
   3. [Compile Sass Files Task](#compile)
@@ -10,19 +9,14 @@
 
 # <a name="intro"></a> Intro
 You might want to use runner tasks during development.  
-These tasks are provided by FreeKernelJS generator, but you will have to install [Grunt](http://gruntjs.com/) globally first.
-
-# <a name="install"></a> Installation
-To install Grunt simply run this command:
-``` 
-    $ npm install -g grunt-cli
-```
+These tasks are provided by FreeKernelJS generator, but you will have to install [Grunt](http://gruntjs.com/) globally first, if you have not done so yet.  
+For installation instructions please refer to the [Installation](/FreeKernelJS/generator-freekerneljs/wiki/installation) page.
 
 # <a name="tasks"></a> Tasks
 The following tasks are available.  
 You must run any task from within the [project_folder](/FreeKernelJS/generator-freekerneljs/wiki/generate-app).
 
-> <a name="important"></a> Please note that for both *`dist`* and *`compile-scss`* tasks you will need to have <a href="https://www.ruby-lang.org/en/">Ruby</a> installed for your environment to work.
+> <a name="important"></a> Please note that for both *`dist`* and *`compile-scss`* tasks you will need to have [Ruby](https://www.ruby-lang.org/en/) installed for your environment to work.
 ``` 
     $ gem install sass
 ```
