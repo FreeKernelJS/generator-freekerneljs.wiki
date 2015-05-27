@@ -8,6 +8,8 @@ Install [Node.js](https://nodejs.org) (including npm)
 Install <a href="http://bower.io/">Bower</a> globally:  
 ``` $ npm install -g bower ```
 
+> If this action fails and you run into some errors, make sure to have [Git](http://git-scm.com/) installed on your machine, and that you have the appropriate permissions or root access to install globally (for example on iOS try `sudo npm install -g bower`).
+
 #### Step 3: 
 Install <a href="http://yeoman.io/">Yeoman</a> globally:  
 ``` $ npm install -g yo ```
