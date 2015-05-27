@@ -5,6 +5,8 @@
 4. [Step 4: Install Grunt](#grunt)
 5. [Step 5: Install FreeKernelJS Generator](#freekerneljs)
 6. [Problems During Installation](#problems)
+  1. [Error: EACCES mkdir](#error-per)
+  2. [peerDependencies Warning](#peerDependencies)
 7. [Recommendations](#recommendations)
 
 # Install FreeKernelJS
@@ -32,7 +34,7 @@ Install FreeKernelJS Generator globally:
 -------------------------------------------------------------
 
 #### <a name="problems"></a> Problems During Installation 
-* Error: EACCES mkdir
+* <a name="error-per"></a> Error: EACCES mkdir
 ```
 npm http GET https://registry.npmjs.org/bower
 npm http 304 https://registry.npmjs.org/bower
@@ -44,7 +46,7 @@ npm ERR!   path: '/usr/local/lib/node_modules/bower',
 ```
 Make sure to have the **appropriate permissions or root access**, so you will be able to install it globally (for example on iOS run `sudo npm install -g bower`)
 
-* peerDependencies Warning:
+* <a name="peerDependencies"></a> peerDependencies Warning:
 ```
 npm WARN peerDependencies The peer dependency yo@>=1.0.0 included from generator-freekerneljs will no
 npm WARN peerDependencies longer be automatically installed to fulfill the peerDependency
