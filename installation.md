@@ -4,7 +4,8 @@
 3. [Step 3: Install Yeoman](#yeoman)
 4. [Step 4: Install Grunt](#grunt)
 5. [Step 5: Install FreeKernelJS Generator](#freekerneljs)
-6. [Recommendations](#recommendations)
+6. [Problems During Installation](#problems)
+7. [Recommendations](#recommendations)
 
 # Install FreeKernelJS
 Follow these steps to setup your environment and install FreeKernelJS:
@@ -15,8 +16,6 @@ Install [Node.js](https://nodejs.org) (including npm)
 #### <a name="bower"></a> Step 2: 
 Install [Bower](http://bower.io/) globally:  
 ``` $ npm install -g bower ```
-
-> If this action fails and you run into some errors make sure to have the **appropriate permissions or root access**, so you will be able to install it globally (for example on iOS run `sudo npm install -g bower`).  
 
 #### <a name="yeoman"></a> Step 3: 
 Install [Yeoman](http://yeoman.io/) globally:  
@@ -32,7 +31,33 @@ Install FreeKernelJS Generator globally:
 
 -------------------------------------------------------------
 
-#### <a name="recommendations"></a> Recommendations: 
+#### <a name="problems"></a> Problems During Installation 
+* Error: EACCES mkdir
+```
+npm http GET https://registry.npmjs.org/bower
+npm http 304 https://registry.npmjs.org/bower
+npm ERR! Error: EACCES, mkdir '/usr/local/lib/node_modules/bower'
+npm ERR!  { [Error: EACCES, mkdir '/usr/local/lib/node_modules/bower']
+npm ERR!   errno: 3,
+npm ERR!   code: 'EACCES',
+npm ERR!   path: '/usr/local/lib/node_modules/bower',
+```
+Make sure to have the **appropriate permissions or root access**, so you will be able to install it globally (for example on iOS run `sudo npm install -g bower`)
+
+* peerDependencies Warning:
+```
+npm WARN peerDependencies The peer dependency yo@>=1.0.0 included from generator-freekerneljs will no
+npm WARN peerDependencies longer be automatically installed to fulfill the peerDependency
+npm WARN peerDependencies in npm 3+. Your application will need to depend on it explicitly.
+```
+Warnings can be ignored, however if you want to fix this you will need to uninstall the generator, update Yeoman, then re-install:
+```
+  $ npm uninstall -g generator-freekerneljs
+  $ npm update -g yo
+  $ npm install -g generator-freekerneljs
+```
+
+#### <a name="recommendations"></a> Recommendations
 - Install [Git](http://git-scm.com/).
 - Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.
 ``` 
