@@ -24,7 +24,7 @@ Install FreeKernelJS Generator globally:
 -------------------------------------------------------------
 
 #### <a name="problems"></a> Problems During Installation 
-* <a name="error-per"></a> Error: EACCES mkdir
+* <a name="error-per"></a> **Error: EACCES mkdir**
 ```
 npm http GET https://registry.npmjs.org/bower
 npm http 304 https://registry.npmjs.org/bower
@@ -34,9 +34,10 @@ npm ERR!   errno: 3,
 npm ERR!   code: 'EACCES',
 npm ERR!   path: '/usr/local/lib/node_modules/bower',
 ```
-Make sure to have the **appropriate permissions or root access**, so you will be able to install it globally (for example on iOS run `sudo npm install -g bower`)
+Make sure to have the **appropriate permissions or root access**, so you will be able to install it globally.  
+For example, on iOS use "sudo": `sudo npm install -g bower yo grunt-cli`.
 
-* <a name="peerDependencies"></a> peerDependencies Warning:
+* <a name="peerDependencies"></a> **peerDependencies Warning**
 ```
 npm WARN peerDependencies The peer dependency yo@>=1.0.0 included from generator-freekerneljs will no
 npm WARN peerDependencies longer be automatically installed to fulfill the peerDependency
@@ -51,7 +52,14 @@ Warnings can be ignored, however if you want to fix this you will need to uninst
 
 #### <a name="recommendations"></a> Recommendations
 - Install [Git](http://git-scm.com/).
-- Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.
+- Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.  
+First you need to test if Ruby and Sass are installed on your machine:
+``` 
+$ ruby -v
+$ sass -v 
+```
+If command not found, to install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Ubuntu](https://www.ruby-lang.org/en/documentation/installation/).  
+Then install the gem sass: 
 ``` 
     $ gem install sass
 ```
