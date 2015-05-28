@@ -16,7 +16,7 @@ For installation instructions please refer to the [Installation](/FreeKernelJS/g
 The following tasks are available.  
 You must run any task from within the [project_folder](/FreeKernelJS/generator-freekerneljs/wiki/generate-app).
 
-> <a name="important"></a> Please note that for both *`dist`* and *`compile-scss`* tasks you will need to have [Ruby installed](/FreeKernelJS/generator-freekerneljs/wiki/installation#recommendations) for your environment to work.
+> <a name="important"></a> Please note that for both *`dist`* and *`compile-scss`* tasks you will need to have [Ruby installed](/FreeKernelJS/generator-freekerneljs/wiki/installation#ruby) for your environment to work.
 
 #### <a name="watch"></a> Watch Task
 Monitoring your application for changes each time you edit your project files.  
