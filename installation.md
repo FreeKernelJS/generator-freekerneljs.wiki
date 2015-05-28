@@ -6,6 +6,8 @@
   1. [Error: EACCES mkdir](#error-per)
   2. [peerDependencies Warning](#peerDependencies)
 5. [Recommendations](#recommendations)
+  1. [Install Git](#git)
+  2. [Install Ruby](#ruby)
 
 # Install FreeKernelJS
 Follow these steps to setup your environment and install FreeKernelJS:
@@ -51,14 +53,14 @@ Warnings can be ignored, however if you want to fix this you will need to uninst
 ```
 
 #### <a name="recommendations"></a> Recommendations
-- Install [Git](http://git-scm.com/).
-- Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.  
+- <a name="git"></a> Install [Git](http://git-scm.com/).
+- <a name="ruby"></a> Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.  
 First you need to test if Ruby and Sass are installed on your machine:
 ``` 
 $ ruby -v
 $ sass -v 
 ```
-If command not found, to install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Ubuntu](https://www.ruby-lang.org/en/documentation/installation/).  
+If command not found, to install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Linux](https://www.ruby-lang.org/en/documentation/installation/).  
 Then install the gem sass: 
 ``` 
     $ gem install sass
