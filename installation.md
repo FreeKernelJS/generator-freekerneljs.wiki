@@ -1,32 +1,35 @@
-#Contents
-1. [Step 1: Install Node.js](#nodejs)
-2. [Step 2: Install Yeoman, Grunt and Bower](#bower)
-3. [Step 3: Install FreeKernelJS Generator](#freekerneljs)
-4. [Problems During Installation](#problems)
-  1. [Error: EACCES mkdir](#error-per)
+# Contents
+1. [Step 1: Install Git](#git)
+2. [Step 2: Install Node.js](#nodejs)
+3. [Step 3: Install Yeoman, Grunt and Bower](#bower)
+4. [Step 4: Install FreeKernelJS Generator](#freekerneljs)
+5. [Problems During Installation](#problems)
+  1. [Error: EACCES](#error-per)
   2. [peerDependencies Warning](#peerDependencies)
-5. [Recommendations](#recommendations)
-  1. [Install Git](#git)
+6. [Recommendations](#recommendations)
   2. [Install Ruby](#ruby)
 
 # Install FreeKernelJS
 Follow these steps to setup your environment and install FreeKernelJS:
 
-#### <a name="nodejs"></a> Step 1: 
+#### <a name="git"></a> Step 1:
+Install [Git](http://git-scm.com/).
+
+#### <a name="nodejs"></a> Step 2: 
 Install [Node.js](https://nodejs.org) (including npm)
 
-#### <a name="bower"></a> Step 2: 
+#### <a name="bower"></a> Step 3: 
 Install [Bower](http://bower.io/), [Yeoman](http://yeoman.io/), and [Grunt](http://gruntjs.com/) globally:  
 ``` $ npm install -g bower yo grunt-cli ```
 
-#### <a name="freekerneljs"></a> Step 3: 
+#### <a name="freekerneljs"></a> Step 4: 
 Install FreeKernelJS Generator globally:   
 ``` $ npm install -g generator-freekerneljs ```
 
 -------------------------------------------------------------
 
-#### <a name="problems"></a> Problems During Installation 
-* <a name="error-per"></a> **Error: EACCES mkdir**
+# <a name="problems"></a> Problems During Installation 
+#### <a name="error-per"></a> **Error: EACCES**
 ```
 npm http GET https://registry.npmjs.org/bower
 npm http 304 https://registry.npmjs.org/bower
@@ -36,10 +39,14 @@ npm ERR!   errno: 3,
 npm ERR!   code: 'EACCES',
 npm ERR!   path: '/usr/local/lib/node_modules/bower',
 ```
-Make sure to have the **appropriate permissions or root access**, so you will be able to install it globally.  
-For example, on iOS use "sudo": `sudo npm install -g bower yo grunt-cli`.
+Make sure to have the **appropriate permissions or root access**, so you will be able to install packages globally.  
+On Windows you must have installation and access permissions set for your user.  
+On iOS use "sudo": `sudo npm install -g bower yo grunt-cli`.  
+On Linux use "sudo" for the specific targeted folder: `sudo chown -R $USER /usr/local/lib/node_modules`.  
+> For further explanation about using sudo when installing npm packages on Linux you can refer to this article: [Sets your user account](http://foohack.com/2010/08/intro-to-npm/)
 
-* <a name="peerDependencies"></a> **peerDependencies Warning**
+
+#### <a name="peerDependencies"></a> **peerDependencies Warning**
 ```
 npm WARN peerDependencies The peer dependency yo@>=1.0.0 included from generator-freekerneljs will no
 npm WARN peerDependencies longer be automatically installed to fulfill the peerDependency
@@ -52,15 +59,15 @@ Warnings can be ignored, however if you want to fix this you will need to uninst
   $ npm install -g generator-freekerneljs
 ```
 
-#### <a name="recommendations"></a> Recommendations
-- <a name="git"></a> Install [Git](http://git-scm.com/).
+# <a name="recommendations"></a> Recommendations
 - <a name="ruby"></a> Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.  
 First you need to test if Ruby and Sass are installed on your machine:
 ``` 
 $ ruby -v
 $ sass -v 
 ```
-If command not found, to install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Linux](https://www.ruby-lang.org/en/documentation/installation/).  
+If command not found -  
+To install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Linux](https://www.ruby-lang.org/en/documentation/installation/).  
 Then install the gem sass: 
 ``` 
     $ gem install sass
