@@ -5,7 +5,8 @@
 4. [Step 4: Install FreeKernelJS Generator](#freekerneljs)
 5. [Problems During Installation](#problems)
   1. [Error: EACCES](#error-per)
-  2. [peerDependencies Warning](#peerDependencies)
+  2. [Warning: fsevents](#fsevents)
+  3. [Warning: peerDependencies](#peerDependencies)
 6. [Recommendations](#recommendations)
   2. [Install Ruby](#ruby)
 
@@ -29,7 +30,7 @@ Install FreeKernelJS Generator globally:
 -------------------------------------------------------------
 
 # <a name="problems"></a> Problems During Installation 
-#### <a name="error-per"></a> **Error: EACCES**
+#### <a name="error-per"></a> Error: EACCES
 ```
 npm http GET https://registry.npmjs.org/bower
 npm http 304 https://registry.npmjs.org/bower
@@ -46,7 +47,14 @@ On Linux use "sudo" for the specific targeted folder: `sudo chown -R $USER /usr/
 > For further explanation about using sudo when installing npm packages on Linux you can refer to this article: [Sets your user account](http://foohack.com/2010/08/intro-to-npm/)
 
 
-#### <a name="peerDependencies"></a> **peerDependencies Warning**
+#### <a name="fsevents"></a> Warning: fsevents
+```
+npm WARN optional dep failed, continuing fsevents@0.3.6
+```
+The "FSEvents" package (been required by Karma) is only available for OS X so if you are installing on a different platform this warning will appear.  
+It is safe to ignore it and continue as usual.
+
+#### <a name="peerDependencies"></a> Warning: peerDependencies
 ```
 npm WARN peerDependencies The peer dependency yo@>=1.0.0 included from generator-freekerneljs will no
 npm WARN peerDependencies longer be automatically installed to fulfill the peerDependency
