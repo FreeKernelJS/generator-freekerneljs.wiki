@@ -5,7 +5,7 @@
 4. [Getting Started](#getting-started)
 5. [Development Tools](#development)
 6. [License](#license)
-7. [Releases](#releases)
+7. [Releases History](#releases)
 
 # <a name="about"></a> About FreeKernelJS
 FreeKernelJS aims to provide developers with a set of tools to generate a Web app structured from a template, and to use common tasks in development such as: testing the application, generate documentation, produce a distribution version, and more.
@@ -43,6 +43,6 @@ A list of available tasks and instructions on how to use them can be found on th
 # <a name="license"></a> License
 This project is under the [MIT License](https://github.com/FreeKernelJS/generator-freekerneljs/blob/master/LICENSE).
 
-# <a name="releases"></a> Releases
+# <a name="releases"></a> Releases History
 [Latest releases](https://github.com/FreeKernelJS/generator-freekerneljs/releases) of FreeKernelJS
 
