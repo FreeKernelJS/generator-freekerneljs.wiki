@@ -44,7 +44,10 @@ Select which template you would like to use. For more details please refer to th
 Use arrows and spacebar to select which packages to include in your application. This can be managed later from the bower.json file.  
 
 - **Application name**  
-Name of main module of the application as appear in the JavaScript files. By default it will use the name of the *`project_folder`* which contains this application.  
+This config will be set as the name of your package, so it must be unique and cannot use spaces.  
+It will also define the name of main module of the application.  
+Default value: *`freekerneljs-project`*.  
+This can be changed later in the different files but make sure you use the same name in all places: package.json, bower.json, app.bootstrap.js, app.module.js, app.routes.js
 
 - **Title of the application**  
 The window title in browser, and the name of the application as displayed above the navigation bar. This can be managed later in code (see index.html, widgets/navbar/template.html).  
