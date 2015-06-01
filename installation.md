@@ -17,7 +17,7 @@ Follow these steps to setup your environment and install FreeKernelJS:
 Install [Git](http://git-scm.com/).
 
 #### <a name="nodejs"></a> Step 2: 
-Install [Node.js](https://nodejs.org) (including npm)
+Install [Node.js](https://nodejs.org)
 
 #### <a name="bower"></a> Step 3: 
 Install [Bower](http://bower.io/), [Grunt](http://gruntjs.com/), and [Yeoman](http://yeoman.io/) globally:  
