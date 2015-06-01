@@ -20,8 +20,8 @@ Install [Git](http://git-scm.com/).
 Install [Node.js](https://nodejs.org) (including npm)
 
 #### <a name="bower"></a> Step 3: 
-Install [Bower](http://bower.io/), [Yeoman](http://yeoman.io/), and [Grunt](http://gruntjs.com/) globally:  
-``` $ npm install -g bower yo grunt-cli ```
+Install [Bower](http://bower.io/), [Grunt](http://gruntjs.com/), and [Yeoman](http://yeoman.io/) globally:  
+``` $ npm install -g bower grunt-cli yo ```
 
 #### <a name="freekerneljs"></a> Step 4: 
 Install FreeKernelJS Generator globally:   
