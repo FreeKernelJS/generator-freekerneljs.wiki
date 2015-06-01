@@ -60,12 +60,8 @@ npm WARN peerDependencies The peer dependency yo@>=1.0.0 included from generator
 npm WARN peerDependencies longer be automatically installed to fulfill the peerDependency
 npm WARN peerDependencies in npm 3+. Your application will need to depend on it explicitly.
 ```
-Warnings can be ignored, however if you want to fix this you will need to uninstall the generator, update Yeoman, then re-install:
-```
-  $ npm uninstall -g generator-freekerneljs
-  $ npm update -g yo
-  $ npm install -g generator-freekerneljs
-```
+Any peerDependencies warnings can safely be ignored.  
+If you would like to read more about it please refer to the [Peer Dependencies article](http://blog.nodejs.org/2013/02/07/peer-dependencies/) on their official website.
 
 # <a name="recommendations"></a> Recommendations
 - <a name="ruby"></a> Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.  
