@@ -5,7 +5,7 @@
 4. [Getting Started](#getting-started)
 5. [Development Tools](#development)
 6. [License](#license)
-7. [Releases](#releases)
+7. [Releases History](#releases)
 
 # <a name="about"></a> About FreeKernelJS
 FreeKernelJS aims to provide developers with a set of tools to generate a Web app structured from a template, and to use common tasks in development such as: testing the application, generate documentation, produce a distribution version, and more.
@@ -15,6 +15,10 @@ FreeKernelJS aims to provide developers with a set of tools to generate a Web ap
 [![Grunt](http://pixel-cookers.github.io/built-with-badges/grunt/grunt-short.png)](http://gruntjs.com/)
 [![Bower](http://pixel-cookers.github.io/built-with-badges/bower/bower-short.png)](http://bower.io/)
 [![Karma](http://pixel-cookers.github.io/built-with-badges/karma/karma-short.png)](https://karma-runner.github.io)
+
+**Support**  
+Supported platforms: Windows, iOS, Linux.  
+Supported Browsers: designed to support the current versions of Chrome, Firefox, and Internet Explorer 10+.
 
 # <a name="use"></a> When Should I Use FreeKernelJS?
 - [x] You are looking to learn the basics.
@@ -30,7 +34,7 @@ A list of available templates is specified in this page: **[Templates](templates
 
 # <a name="getting-started"></a> Getting Started
 1. **[Installation](installation)**: first, you will need to install the environment with only 4 easy steps!
-2. **[Generating A New App](generate-app)**: then you can learn how to generate a new app, and how to configure it. 
+2. **[Generate A New App](generate-app)**: then you can learn how to generate a new app, and how to configure it. 
 
 # <a name="development"></a> Development Tools
 FreeKernelJS comes with a set of tasks, powered by Grunt, which can be used during development to perform routine operations such as: unit testing, distribution, Sass compilation, etc.  
@@ -39,6 +43,6 @@ A list of available tasks and instructions on how to use them can be found on th
 # <a name="license"></a> License
 This project is under the [MIT License](https://github.com/FreeKernelJS/generator-freekerneljs/blob/master/LICENSE).
 
-# <a name="releases"></a> Releases
+# <a name="releases"></a> Releases History
 [Latest releases](https://github.com/FreeKernelJS/generator-freekerneljs/releases) of FreeKernelJS
 
