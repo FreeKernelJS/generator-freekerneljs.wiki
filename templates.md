@@ -17,6 +17,7 @@ A basic application which uses AngularJS as the MVC framework, combined with Boo
 * Dependencies:
   * angular
   * angular-ui-router
+  * angular-translate
   * bootstrap
   * script.js
 
@@ -25,9 +26,11 @@ A basic application which uses AngularJS as the MVC framework, combined with Boo
   * Modular architecture that can be extended
   * Best practices for performance
   * Responsive UI
+  * Http service
+  * Localization
   * Sass CSS preprocessors
-  * String format service
   * Documentation format example to be used with ngdocs
+  * Unit testing with Jasmine
   * HTML 5 structure
 
 
@@ -38,13 +41,17 @@ A basic application which uses AngularJS as the MVC framework, combined with Ang
   * angular
   * angular-material 
   * angular-ui-router
+  * angular-translate
   * script.js
 
 * Features:
   * Routing and sharing data between different sections in the application
   * Modular architecture that can be extended
   * Best practices for performance
+  * Responsive UI
+  * Http service
+  * Localization
   * Sass CSS preprocessors
-  * String format service
   * Documentation format example to be used with ngdocs
+  * Unit testing with Jasmine
   * HTML 5 structure
