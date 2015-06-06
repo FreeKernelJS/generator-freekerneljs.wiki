@@ -93,14 +93,18 @@ The *`project_folder`* should now have the following folders and files structure
 └── project_folder
     ├── app/
     ├── bower_components/
+    ├── node_modules/
     ├── .bowerrc
     ├── bower.json
+    ├── package.json
     └── Gruntfile.js
 ```
 - **app folder**: containes the application.
 - **bower_components folder**: contains external package dependencies that were installed by Bower, and are listed inside the bower.json file.
+- **node_modules folder**: contains packages required by FreeKernelJS generator.
 - **.bowerrc file**: can be edited to save external dependencies (managed by Bower) into a different location.
 - **bower.json file**: a list of all external dependencies managed by Bower. You can add/change dependencies and/or versions.
+- **package.json**: file that describes information of the application (name, description, version number, etc).
 - **Gruntfile.js file**: contains Grunt tasks. Can be edited to add more tasks or manage existing tasks. For details please refer to the [Use Grunt Tasks in Development](/FreeKernelJS/generator-freekerneljs/wiki/grunt-tasks) page.
 
 # <a name="launch"></a> Launch The Application
@@ -108,7 +112,7 @@ You should refer to this URL in the browser: *`http://<local_server>/<project_fo
 
 > If the *`project_folder`* is not located directly under your server root, you can copy it there and then run the URL from browser.
 
-This should be the result:
+The result should look something like the below image (depends on the template that you have selected):
 
 ![](/FreeKernelJS/generator-freekerneljs/wiki/images/app.png)
 
