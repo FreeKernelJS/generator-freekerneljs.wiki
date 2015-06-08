@@ -61,7 +61,8 @@ Instructions about the format and how to write it can be found here: [Writing An
 ```
 
 #### <a name="testing"></a> Unit Testing Task
-Run tests that were written with [Jasmine](http://jasmine.github.io/edge/introduction.html) testing framework using [Karma](https://karma-runner.github.io). 
+Continuously run tests during development using [Karma](https://karma-runner.github.io) server.   
+Describe your tests with [Jasmine](http://jasmine.github.io/edge/introduction.html), each time you save a spec file your code will be re-tested against it.
 ``` 
     $ cd <project_folder>
     $ grunt test
