@@ -37,7 +37,7 @@ Compiling Sass files (.scss) into CSS, compressing JavaScript code, and creating
     $ cd <project_folder>
     $ grunt dist
 ```
-After running this task you will find the distributed version in this folder: *`<project_folder>\dist`*.  
+After running this task you will find the distributed version inside this folder: *`<project_folder>/dist`*.  
 You can now run the application in development or in production mode by selecting the corresponding URL:
 
 *`http://<local_server>/<project_folder>/app`* will run the application in development mode.  
@@ -59,9 +59,12 @@ Instructions about the format and how to write it can be found here: [Writing An
     $ cd <project_folder>
     $ grunt docs
 ```
+After running this task the generated docs will be output to: *`<project_folder>/app/docs`*.  
+To run and test it in browser, browse to: `http://<local_server>/<project_folder>/app/docs`
 
 #### <a name="testing"></a> Unit Testing Task
-Run tests that were written with [Jasmine](http://jasmine.github.io/edge/introduction.html) testing framework using [Karma](https://karma-runner.github.io). 
+Continuously run tests during development using [Karma](https://karma-runner.github.io) server.   
+Describe your tests with [Jasmine](http://jasmine.github.io/edge/introduction.html), each time you save a spec file your code will be re-tested against it, and any errors or warnings will be logged.
 ``` 
     $ cd <project_folder>
     $ grunt test
