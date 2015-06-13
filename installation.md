@@ -67,12 +67,12 @@ If you would like to read more about it please refer to the [Peer Dependencies a
 - <a name="ruby"></a> Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.  
 First you need to test if Ruby and Sass are installed on your machine:
 ``` 
-$ ruby -v
-$ sass -v 
+    $ ruby -v
+    $ sass -v 
 ```
 If command not found -  
 To install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Linux](https://www.ruby-lang.org/en/documentation/installation/).  
 Then install the gem sass: 
 ``` 
-$ gem install sass
+    $ gem install sass
 ```
