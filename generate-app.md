@@ -9,7 +9,7 @@
 # <a name="create-folder"></a> Create The Project Folder
 First, you will need to create a new *`project_folder`* where you would like for your app files to be output by the generator, then change directory to this folder. 
 
->For documentation purposes it is called *`project_folder`* but you can use any name that you want.
+>For documentation purpose it is being called *`project_folder`* but you can use any name that you want.
 
 The *`project_folder`* will contain both the development and the distribution versions of the application.  
 You can create the project folder directly under your local server root (recommended).
