@@ -74,5 +74,5 @@ If command not found -
 To install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Linux](https://www.ruby-lang.org/en/documentation/installation/).  
 Then install the gem sass: 
 ``` 
-    $ gem install sass
+$ gem install sass
 ```
