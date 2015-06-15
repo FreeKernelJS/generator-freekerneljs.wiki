@@ -138,7 +138,7 @@ Whenever you run the generator it will asynchronously check in the background fo
 If a newer version is available it will notify you of this.
 
 The upgrade must be preformed from within the Workspace folder.  
-To upgrade use this commands:
+To upgrade use these commands in that order:
 ``` 
     $ cd <workspace_folder>
     $ npm update -g generator-freekerneljs
