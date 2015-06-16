@@ -24,7 +24,8 @@ each task must also specify the name of the Project it refers to using the *`--p
 
 #### <a name="watch"></a> Watch Task
 Monitoring your application for changes each time you save a file in your project.  
-To be able to use this task you need first to edit this file *`<workspace_folder>/<project_folder>/app/index.html`*, and uncomment the following line:
+To be able to use this task you need first to edit this file *`<workspace_folder>/<project_folder>/app/index.html`*,  
+and uncomment the following line:
 ``` 
  <!-- <script src="//localhost:35729/livereload.js"></script> -->
 ``` 
