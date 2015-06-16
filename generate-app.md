@@ -24,7 +24,7 @@ You can set it up with any name that you choose.
 
 
 # <a name="project"></a> A Project
-Once you have a Workspace, you can run the generator and start creating new Projects inside.  
+Once you have a Workspace, you can run the generator inside and start creating new Projects.  
 A Project is a folder that contains the app files, bower components, and any other file required in order to convert it into an independent package when needed.
 
 Each time you run the generator it will create a new Project with this structure:
