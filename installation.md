@@ -5,8 +5,9 @@
 4. [Step 4: Install FreeKernelJS Generator](#freekerneljs)
 5. [Problems During Installation](#problems)
   1. [Error: EACCES](#error-per)
-  2. [Warning: fsevents](#fsevents)
-  3. [Warning: peerDependencies](#peerDependencies)
+  2. [Error: npm ERR!](#error-npm)
+  3. [Warning: fsevents](#fsevents)
+  4. [Warning: peerDependencies](#peerDependencies)
 6. [Recommendations](#recommendations)
   2. [Install Ruby](#ruby)
 
@@ -50,6 +51,17 @@ On iOS use "sudo": `sudo npm install -g bower yo grunt-cli`.
 On Linux use "sudo" for the specific targeted folder: `sudo chown -R $USER /usr/local/lib/node_modules`.  
 > For further explanation about using sudo when installing npm packages on Linux you can refer to this article: [Sets your user account](http://foohack.com/2010/08/intro-to-npm/)
 
+
+#### <a name="error-npm"></a> Error: npm ERR!
+```
+npm ERR! tar.unpack error reading ...
+```
+When re-installing frequently sometimes npm's cache gets confused. You can reset it using:
+```
+npm cache clean
+```
+Then run the generator again.  
+For other issues with npm: [Troubleshooting](https://github.com/npm/npm/wiki/Troubleshooting)
 
 #### <a name="fsevents"></a> Warning: fsevents
 ```
