@@ -30,9 +30,9 @@ A Project is a folder that contains the app files, bower components, and any oth
 Each time you run the generator it will create a new Project with this structure:
 ```
 .
-└── workspace_folder
-    ├── node_modules
-    └── project_folder
+└── workspace_folder/
+    ├── node_modules/
+    └── project_folder/
         ├── app/
         ├── bower_components/
         ├── .bowerrc
@@ -42,13 +42,13 @@ Each time you run the generator it will create a new Project with this structure
         ├── .gitignore
         └── README.md
 ```
-- **app folder**: containes the application.
-- **bower_components folder**: contains external package dependencies that were installed by Bower, and are listed inside the bower.json file.
-- **node_modules folder**: contains packages required by FreeKernelJS generator.
-- **.bowerrc file**: can be edited to save external dependencies (managed by Bower) into a different location.
-- **bower.json file**: a list of all external dependencies managed by Bower. You can add/change dependencies and/or versions.
-- **package.json**: file that describes information of the application (name, description, version number, etc).
-- **Gruntfile.js file**: contains Grunt tasks. Can be edited to add more tasks or manage existing tasks. For details please refer to the [Use Grunt Tasks in Development](/FreeKernelJS/generator-freekerneljs/wiki/grunt-tasks) page.
+- `node_modules`: this folder contains packages required by FreeKernelJS generator.
+- `app`: this folder containes the application.
+- `bower_components`: this folder contains external package dependencies that were installed by Bower, and are listed inside the bower.json file.
+- `.bowerrc`: this file can be edited to save external dependencies (managed by Bower) into a different location.
+- `bower.json`: this file listed all external dependencies managed by Bower. You can add/change dependencies and/or versions.
+- `package.json`: a file that describes information of the application (name, description, version number, etc).
+- `Gruntfile.js`: this file contains Grunt tasks. Can be edited to add more tasks or manage existing tasks. For details please refer to the [Use Grunt Tasks in Development](/FreeKernelJS/generator-freekerneljs/wiki/grunt-tasks) page.
 
 
 # <a name="create-project"></a> Generating New Project
