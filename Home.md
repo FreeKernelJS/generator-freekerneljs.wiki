@@ -5,7 +5,7 @@
 4. [Getting Started](#getting-started)
 5. [Development Tools](#development)
 6. [License](#license)
-7. [Releases History](#releases)
+7. [Releases](#releases)
 
 # <a name="about"></a> About FreeKernelJS
 FreeKernelJS aims to provide developers with a set of tools to generate a Web app structured from a template, and to use common tasks in development such as: testing the application, generate documentation, produce a distribution version, and more.
@@ -30,7 +30,8 @@ Supported Browsers: designed to support the current versions of Chrome, Firefox,
 # <a name="templates"></a> Templates
 FreeKernelJS offers a collection of templates from which you can choose.  
 Each template contains different features and UI libraries, and can be used to generate an app.  
-A list of available templates is specified in this page: **[Templates](templates)**
+A list of available templates is specified on this page: **[Templates](https://github.com/FreeKernelJS/generator-freekerneljs/wiki/templates)**.  
+In addition, you can enlarge your collection of templates by **[Creating a Custom Template]()** yourself.
 
 # <a name="getting-started"></a> Getting Started
 1. **[Installation](installation)**: first, you will need to install the environment with only 4 easy steps!
@@ -43,5 +44,5 @@ A list of available tasks and instructions on how to use them can be found on th
 # <a name="license"></a> License
 This project is under the [MIT License](https://github.com/FreeKernelJS/generator-freekerneljs/blob/master/LICENSE).
 
-# <a name="releases"></a> Releases History
-[Latest releases](https://github.com/FreeKernelJS/generator-freekerneljs/releases) of FreeKernelJS
+# <a name="releases"></a> Releases
+Complete historical information about the FreeKernelJS releases, including notes and download links, can be found on the [releases page](https://github.com/FreeKernelJS/generator-freekerneljs/releases).
