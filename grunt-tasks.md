@@ -59,14 +59,14 @@ The output file is: *`<workspace_folder>/<project_folder>/app/assets/css/app.css
 ```
 
 #### <a name="docs"></a> Generate Documentation Task
-Generates documentation from comments in source code for AngularJS application.  
+Generates API documentation easily from comments in source code, for AngularJS application.  
 Instructions about the format and how to write it can be found here: [Writing AngularJS Documentation](https://github.com/angular/angular.js/wiki/Writing-AngularJS-Documentation) 
 ``` 
     $ cd <workspace_folder>
     $ grunt docs --project=<project_folder>
 ```
 After running this task the generated docs will be output to: *`<workspace_folder>/<project_folder>/app/docs`*.  
-To run and test it in browser, go to this URL: `http://<local_server>/<workspace_folder>/<project_folder>/app/docs`
+To run and test it in browser, open this URL: `http://<local_server>/<workspace_folder>/<project_folder>/app/docs`
 
 #### <a name="testing"></a> Unit Testing Task
 Continuously run tests during development using [Karma](https://karma-runner.github.io) server.   
