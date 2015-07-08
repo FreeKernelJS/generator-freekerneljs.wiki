@@ -77,7 +77,7 @@ Each Template is in fact represented by an independent package or a Git reposito
   * All JavaScript files must be located under the `src` folder.
   * Use `test` folder to add testing to the application.
   * `docs` folder is optional. If you wish to add some custom content to the documentation you can use the `content` folder for this purpose. 
-  * The `scss` folder: this folder only contains the `app.scss' file, which being used as a pointer to the selected theme. For more information please read: [Creating A Custom Theme]().
+  * The `scss` folder: this folder only contains the `app.scss' file, which being used as a pointer to the selected theme. For more information please read: [Creating A Custom Theme](/FreeKernelJS/generator-freekerneljs/wiki/Themes#custom).
 
 **Step 2**: When the `Template package` is ready, switch to your workspace and install the new package:
 ```
