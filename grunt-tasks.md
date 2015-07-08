@@ -9,7 +9,7 @@
 
 # <a name="intro"></a> Intro
 You might want to use runner tasks during development.  
-These tasks are provided by FreeKernelJS generator, but you will have to install [Grunt](http://gruntjs.com/) globally first, if you have not done so yet.  
+These tasks are provided by FreeKernelJS Generator, but you will have to install [Grunt](http://gruntjs.com/) globally first, if you have not done so yet.  
 For installation instructions please refer to the [Installation](/FreeKernelJS/generator-freekerneljs/wiki/installation) page.
 
 # <a name="tasks"></a> Tasks
@@ -23,7 +23,7 @@ each task must also specify the name of the Project it refers to using the *`--p
 > <a name="important"></a> Please note that for both *`dist`* and *`compile-scss`* tasks you will need to have [Ruby installed](/FreeKernelJS/generator-freekerneljs/wiki/installation#ruby) for your environment to work.
 
 #### <a name="watch"></a> Watch Task
-Monitoring your application for changes each time you save a file in your project.  
+Monitoring your application for changes each time you save a file in your Project.  
 To be able to use this task you need first to edit this file *`<workspace_folder>/<project_folder>/app/index.html`*,  
 and uncomment the following line:
 ``` 

@@ -1,5 +1,7 @@
 * [Home](/FreeKernelJS/generator-freekerneljs/wiki)
-* [Templates](/FreeKernelJS/generator-freekerneljs/wiki/templates)
+* [Concept and Terminology](/FreeKernelJS/generator-freekerneljs/wiki/Concept-and-Terminology)
 * [Installation](/FreeKernelJS/generator-freekerneljs/wiki/installation)
+* [Templates](/FreeKernelJS/generator-freekerneljs/wiki/templates)
+* [Themes](/FreeKernelJS/generator-freekerneljs/wiki/Themes)
 * [Generate and Manage New Projects](/FreeKernelJS/generator-freekerneljs/wiki/generate-app)
 * [Use Grunt Tasks in Development](/FreeKernelJS/generator-freekerneljs/wiki/grunt-tasks)

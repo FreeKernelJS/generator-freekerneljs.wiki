@@ -60,7 +60,7 @@ When re-installing frequently sometimes npm's cache gets confused. You can reset
 ```
 npm cache clean
 ```
-Then run the generator again.  
+Then run the Generator again.  
 For other issues with npm: [Troubleshooting](https://github.com/npm/npm/wiki/Troubleshooting)
 
 #### <a name="fsevents"></a> Warning: fsevents

@@ -1,18 +1,15 @@
 #Contents
-1. [The Workspace](#workspace)
-2. [A Project](#project)
-3. [Generating New Project](#create-project)
-4. [Set Up Configurations](#setup)
-5. [The Output Files](#output)
-6. [Launch The Application](#launch)
-7. [Upgrading Your Workspace](#upgrade)
-8. [Convert To Independent Package](#convert)
+1. [Creating a Workspace](#workspace)
+2. [Generating a New Project](#create-project)
+3. [Set Up Configurations](#setup)
+4. [The Output Files](#output)
+5. [Launch The Application](#launch)
+6. [Upgrading Your Workspace](#upgrade)
+7. [Convert To Independent Package](#convert)
 
 
-# <a name="workspace"></a> The Workspace
-FreeKernelJS uses a Workspace which supports the production of multiple Web applications.  
-A Workspace is simply a folder that contains required npm packages, and saves time by eliminating 
-the need to re-download them each time when generating a new application.
+# <a name="workspace"></a> Creating a Workspace
+FreeKernelJS uses a work environment which called [Workspace](/FreeKernelJS/generator-freekerneljs/wiki/Concept-and-Terminology#workspace).
 
 The *`workspace_folder`* can be created directly under your local server root (recommended).  
 You can set it up with any name that you choose.
@@ -23,36 +20,9 @@ You can set it up with any name that you choose.
 ```
 
 
-# <a name="project"></a> A Project
-Once you have a Workspace, you can run the generator inside and start creating new Projects.  
-A Project is a folder that contains the app files, bower components, and any other file required in order to convert it into an independent package when needed.
-
-Each time you run the generator it will create a new Project with this structure:
-```
-.
-└── workspace_folder/
-    ├── node_modules/
-    └── project_folder/
-        ├── app/
-        ├── bower_components/
-        ├── .bowerrc
-        ├── bower.json
-        ├── package.json
-        ├── Gruntfile.js
-        ├── .gitignore
-        └── README.md
-```
-- `node_modules`: this folder contains packages required by FreeKernelJS generator.
-- `app`: this folder containes the application.
-- `bower_components`: this folder contains external package dependencies that were installed by Bower, and are listed inside the bower.json file.
-- `.bowerrc`: this file can be edited to save external dependencies (managed by Bower) into a different location.
-- `bower.json`: this file listed all external dependencies managed by Bower. You can add/change dependencies and/or versions.
-- `package.json`: a file that describes information of the application (name, description, version number, etc).
-- `Gruntfile.js`: this file contains Grunt tasks. Can be edited to add more tasks or manage existing tasks. For details please refer to the [Use Grunt Tasks in Development](/FreeKernelJS/generator-freekerneljs/wiki/grunt-tasks) page.
-
-
-# <a name="create-project"></a> Generating New Project
-To run the generator and to generate a new Project, first switch to your Workspace folder:
+# <a name="create-project"></a> Generating a New Project
+Once you have a Workspace, you can run the Generator inside and start creating new [Projects](/FreeKernelJS/generator-freekerneljs/wiki/Concept-and-Terminology#project).  
+To run the Generator and to generate a new Project, first switch to your Workspace folder:
 ```
     $ cd <local_server>/<workspace_folder>
 ```
@@ -60,23 +30,23 @@ Then use this command:
 ```
     $ yo freekerneljs 
 ```
-If the generator is already installed and a newer version is available it will notify you of this.  
+If the Generator is already installed and a newer version is available it will notify you of this.  
 For more information on how to upgrade read [Upgrading Your Workspace](#upgrade).
 
-> Running the generator for the first time will take longer than the usual because it needs to install all the npm dependencies.  
+> Running the Generator for the first time will take longer than the usual because it needs to install all the npm dependencies.  
 On a very slow machine it might take up to 10 minutes.
 
 
 # <a name="setup"></a> Set Up Configurations
 During installation, various configuration values can be set for your Project.  
-The generator wizard will prompt you for values, or you can accept default by pressing enter.  
+The Generator wizard will prompt you for values, or you can accept default by pressing enter.  
 After the installation is complete you can still set these values manually.
 
 ![](/FreeKernelJS/generator-freekerneljs/wiki/images/freekerneljs-generator.png)
 
 #### Available configurations:
 - **Select a template**  
-Select which template you would like to use. For more details please refer to the [Templates](/FreeKernelJS/generator-freekerneljs/wiki/templates) page.  
+Select which Template you would like to use. For more details please refer to the [Templates](/FreeKernelJS/generator-freekerneljs/wiki/templates) page.  
 
 - **Packages to be included**  
 Use arrows and spacebar to select which packages to include in your application. This can be managed later from within the bower.json file.  
@@ -128,9 +98,9 @@ To run it you need to refer to this URL in the browser: *`http://<local_server>/
 
 > If the *`project_folder`* is not located directly under your server root, you can copy it there and then run the URL from browser.
 
-The result should look something like the below image (depends on the template that you have selected):
+The result should look something like the below image (depends on the Template that you have selected):
 
-![](/FreeKernelJS/generator-freekerneljs/wiki/images/app.png)
+![](/FreeKernelJS/Generator-freekerneljs/wiki/images/app.png)
 
 
 # <a name="upgrade"></a> Upgrading Your Workspace
