@@ -59,7 +59,6 @@ Linux:
     $ sudo apt-get install ruby-sass
 ```
 
--------------------------------------------------------------
 
 # <a name="problems"></a> Problems During Installation 
 #### <a name="error-per"></a> Error: EACCES
