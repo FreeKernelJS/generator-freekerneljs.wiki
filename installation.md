@@ -3,13 +3,14 @@
 2. [Step 2: Install Node.js](#nodejs)
 3. [Step 3: Install Yeoman, Grunt and Bower](#bower)
 4. [Step 4: Install FreeKernelJS Generator](#freekerneljs)
-5. [Problems During Installation](#problems)
-  1. [Error: EACCES](#error-per)
-  2. [Error: npm ERR!](#error-npm)
-  3. [Warning: fsevents](#fsevents)
-  4. [Warning: peerDependencies](#peerDependencies)
-6. [Recommendations](#recommendations)
-  2. [Install Ruby](#ruby)
+5. [Install Ruby With Gem Sass (recommended)](#ruby)
+6. [Problems During Installation](#problems)
+  * [Error: EACCES](#error-per)
+  * [Error: npm ERR! General](#error-npm-general)
+  * [Error: npm ERR! PhantomJS](#error-npm-phantomjs)
+  * [Warning: fsevents](#fsevents)
+  * [Warning: peerDependencies](#peerDependencies)
+
 
 # Install FreeKernelJS
 Follow these steps to setup your environment and install FreeKernelJS:
@@ -32,6 +33,32 @@ Install FreeKernelJS Generator globally:
     $ npm install -g generator-freekerneljs
 ```
 
+# <a name="ruby"></a> Install Ruby With Gem Sass
+Installing Ruby is not a must but we highly recommend doing so or otherwise you will not be able to compile your scss files into CSS.  
+
+#### Step 1: Test if Ruby and Sass are installed:
+``` 
+    $ ruby -v
+    $ sass -v 
+```
+If command not found, continue with the following steps.  
+
+#### Step 2: Install Ruby
+To install Ruby use one of the installers or managers available on these Websites: 
+- [Windows](http://rubyinstaller.org/downloads/). Make sure to mark the checkbox that adds Ruby to your path.
+- [iOS](http://railsinstaller.org/en) 
+- [Linux](https://www.ruby-lang.org/en/documentation/installation/).  
+
+#### Step 3: Install Gem Sass
+Windows, iOS: 
+``` 
+    $ gem install sass
+```
+Linux:
+``` 
+    $ sudo apt-get install ruby-sass
+```
+
 -------------------------------------------------------------
 
 # <a name="problems"></a> Problems During Installation 
@@ -51,8 +78,7 @@ On iOS use "sudo": `sudo npm install -g bower yo grunt-cli`.
 On Linux use "sudo" for the specific targeted folder: `sudo chown -R $USER /usr/local/lib/node_modules`.  
 > For further explanation about using sudo when installing npm packages on Linux you can refer to this article: [Sets your user account](http://foohack.com/2010/08/intro-to-npm/)
 
-
-#### <a name="error-npm"></a> Error: npm ERR!
+#### <a name="error-npm-general"></a> Error: npm ERR! General
 ```
 npm ERR! tar.unpack error reading ...
 ```
@@ -62,6 +88,13 @@ npm cache clean
 ```
 Then run the Generator again.  
 For other issues with npm: [Troubleshooting](https://github.com/npm/npm/wiki/Troubleshooting)
+
+#### <a name="error-npm-phantomjs"></a> Error: npm ERR! PhantomJS
+```
+npm ERR! Failed at the phantomjs@1.9.17 install script node install.js
+```
+This error can appear due to some specific settings with the installed Antivirus.  
+To solve this open your antivirus management console and update your settings/rules.
 
 #### <a name="fsevents"></a> Warning: fsevents
 ```
@@ -78,17 +111,3 @@ npm WARN peerDependencies in npm 3+. Your application will need to depend on it 
 ```
 Any peerDependencies warnings can safely be ignored.  
 If you would like to read more about it please refer to the [Peer Dependencies article](http://blog.nodejs.org/2013/02/07/peer-dependencies/) on their official website.
-
-# <a name="recommendations"></a> Recommendations
-- <a name="ruby"></a> Install [Ruby](https://www.ruby-lang.org/en/) with gem sass.  
-First you need to test if Ruby and Sass are installed on your machine:
-``` 
-    $ ruby -v
-    $ sass -v 
-```
-If command not found -  
-To install Ruby use an installer or a manager: [Windows](http://rubyinstaller.org/downloads/), [iOS](http://railsinstaller.org/en), [Linux](https://www.ruby-lang.org/en/documentation/installation/).  
-Then install the gem sass: 
-``` 
-    $ gem install sass
-```
